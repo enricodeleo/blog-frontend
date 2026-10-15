@@ -1,7 +1,7 @@
 ---
 title: "NanoPi R76S: da 600 Mbps a 2 Gbps con OpenWrt"
 date: "2025-10-05T09:00:00.000Z"
-updated: "2026-07-08"
+updated: "2026-10-16"
 categories:
   - "networking"
   - "devops"
@@ -21,6 +21,8 @@ sticky: false
 Questa settimana ho sostituito il mio amatissimo **EdgeRouter X SFP** (un router a mio avviso ottimo per qualità/prezzo ma purtroppo limitato a 1gbps) 
 con un **NanoPi R76S**, un piccolo router ARMv8 basato su **Rockchip RK3576**, pubblicizzato con porte **2.5GbE**.  
 Sulla carta, doveva essere perfetto ma nella pratica… **non lo era affatto**.
+
+> **Aggiornamento 16 ottobre 2026:** se il router si "congela" per 1–2 minuti con i torrent, o la WAN non supera i ~600 Mbps, vai all'[aggiornamento in fondo](#aggiornamento-16-ottobre-2026-stabilità-non-solo-velocità): full-cone NAT e RPS sui device VLAN/PPPoE.
 
 ## Perché ho scelto il FriendlyELEC NanoPi R76S
 
@@ -296,3 +298,69 @@ Di default, OpenWrt/FriendlyWrt non imposta:
 * RPS/XPS su tutti i core
 
 Con pochi accorgimenti, questo piccolo router passa da **midrange** a **full 2.5 Gbps router**. In barba a cosa si possa pensare dei _soft router_.
+
+---
+
+## Aggiornamento 16 ottobre 2026: stabilità, non solo velocità
+
+Un anno dopo, due nuove scoperte. Questa volta riguardano la stabilità, non solo la banda.
+
+**TL;DR**
+
+- FriendlyWrt abilita di default il **full-cone NAT** (`nft_fullcone`). Costa circa **2 ms di CPU per ogni nuovo flusso UDP in uscita**. La DHT di un client torrent genera migliaia di nuovi flussi al secondo → tutti i core saturano → l'intera rete si "congela" per 1–2 minuti. Anche i client cablati. Lo switching puro in LAN continua a funzionare, e per questo sembra un problema di Wi-Fi. Non lo è.
+- La modifica di steering che conta davvero non è sulle NIC fisiche: è sui **device WAN virtuali (VLAN + PPPoE)**, che il packet steering nativo salta del tutto.
+
+### 1️⃣ Disattiva il full-cone NAT (ovvero: perché il router si blocca a caso)
+
+Verifica:
+
+```bash
+uci show firewall | grep -i fullcone
+```
+
+Se qualcosa vale `1`, impostalo a `0` sulla zona **wan** (`fullcone`, `fullcone4`, `fullcone6`, di solito `@zone[1]`: verifica con `uci show firewall`), poi:
+
+```bash
+uci commit firewall && service firewall restart
+```
+
+Il masquerade classico va benissimo per un uso domestico tipico. Unico compromesso: con UPnP spento il NAT diventa più restrittivo, e qualche console potrebbe richiedere un forward UDP manuale.
+
+I numeri sul mio router: con il fullcone attivo, un burst DHT di Deluge bloccava il router per **~137 s** alla volta. Con il fullcone spento: **65 minuti** di carico DHT intenso, **zero pacchetti persi**, picco del 27% su un singolo core.
+
+### 2️⃣ Steering lato LAN: un core non basta
+
+Con il packet steering nativo (`packet_steering='1'`), `eth1` riceve una maschera RPS a singolo core (`04` nel mio caso). Per il traffico normale va bene, ma un burst di nuovi flussi accoda tutto su quell'unico core. Ho catturato **38.041 pacchetti** in backlog sulla CPU2 per ~137 s. Lo stesso burst con RPS `ff` si è smaltito in circa **1 s**:
+
+```bash
+grep . /sys/class/net/eth1/queues/rx-*/rps_cpus   # 04 = singolo core
+for RX in /sys/class/net/eth1/queues/rx-*; do echo ff > "$RX/rps_cpus"; done
+```
+
+RPS distribuisce solo l'elaborazione software in ricezione: non sposta gli IRQ hardware. Puoi osservarlo per singola CPU in `/proc/net/softnet_stat` (su questo kernel 6.1 il backlog è la colonna 12).
+
+### 3️⃣ Il punto chiave: lo steering nativo salta i device VLAN/PPPoE
+
+A distanza di un anno, questo si è rivelato il vero fix del "router da 600 Mbps". Il packet steering nativo configura solo le NIC fisiche. I miei `eth0.835` e `pppoe-wan` erano fermi a RPS `00` → CPU0 inchiodata al 100% di softirq durante il download, con gli altri core a riposo → ~667 Mbps. Impostando RPS `ff` + 32768 flow entry su entrambi i device virtuali: **2309 Mbps sullo stesso server di test**, con le stesse maschere sulle interfacce fisiche:
+
+```bash
+for DEV in eth0.835 pppoe-wan; do
+  for RX in /sys/class/net/$DEV/queues/rx-*; do
+    echo ff > "$RX/rps_cpus"
+    echo 32768 > "$RX/rps_flow_cnt"
+  done
+done
+```
+
+Questo spiega anche perché lo script "tutto `ff`" descritto sopra funzionava: il suo hook NET copriva per caso anche i device `pppoe-*` e VLAN. La modifica **minima** efficace è l'RPS sulla WAN virtuale: non serve `ff` sulle NIC fisiche, le maschere native `01`/`04` + XPS `ff` vanno bene.
+
+**Attenzione:** questi device vengono ricreati a ogni reboot o riconnessione PPPoE, quindi vanno riconfigurati su `add`/`ifup` (gli hook descritti sopra lo fanno già: tieni il caso `pppoe-*`). E verifica **tutte e quattro** le interfacce:
+
+```bash
+grep . /sys/class/net/eth0/queues/rx-*/rps_cpus \
+       /sys/class/net/eth1/queues/rx-*/rps_cpus \
+       /sys/class/net/eth0.835/queues/rx-*/rps_cpus \
+       /sys/class/net/pppoe-wan/queues/rx-*/rps_cpus
+```
+
+Da allora nessun blocco, e il throughput WAN è tornato sopra i 2 Gbps. Due default che FriendlyWrt dovrebbe davvero ripensare: il fullcone attivo out of the box, e un packet steering che ignora i device WAN virtuali 🙂
