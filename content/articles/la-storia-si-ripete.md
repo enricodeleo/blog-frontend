@@ -2,6 +2,7 @@
 title: "La storia si ripete"
 description: "Nel 2015 i graph database erano il futuro. Oggi uso Postgres per quasi tutto. Nel mezzo: MongoDB, ObjectId misti, e il solito conto arrivato dopo. Sta succedendo di nuovo con i vector database."
 date: "2026-03-30T10:00:00.000Z"
+updated: "2026-12-30"
 categories:
   - "dev"
 tags:
@@ -95,3 +96,7 @@ Nei progetti ho una regola che mi porto dietro da anni: **minimum diff, less mov
 deve capire, mantenere, aggiornare. **Il costo non è mai solo tecnico — è cognitivo, operativo, economico.**
 
 Scegliere la tecnologia più "dritta" che risolve il problema non è una scorciatoia. È il mestiere.
+
+---
+
+**Citato in:** Longo M.C., Faraci R. (2026), "Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms", *Sinergie Italian Journal of Management*, 44(3), 329-357. [doi.org/10.7433/s131.2026.12](https://doi.org/10.7433/s131.2026.12)
