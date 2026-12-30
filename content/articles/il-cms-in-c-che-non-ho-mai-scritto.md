@@ -1,7 +1,8 @@
 ---
 title: "Il CMS in C che non ho mai scritto"
-description: "Nel 2015 avrei potuto scrivere un CMS in C. Ho scelto WordPress. Sei mesi dopo avevo 9.000 signup, app del mese su App Store Italia e 400k raccolti dagli investitori. Team di sviluppo: io."
+description: "Nel 2015 avrei potuto scrivere un CMS in C. Ho scelto WordPress. Sei mesi dopo avevo 9.000 signup, app del mese su App Store Italia e quasi 500k raccolti dagli investitori. Team di sviluppo: io."
 date: "2026-03-28T10:00:00.000Z"
+updated: "2026-12-30"
 categories:
   - "dev"
   - "startup"
@@ -51,7 +52,7 @@ In sei mesi, team di sviluppo, UI, UX, DevOps composto da... **soltanto me**:
 
 Il back office era "gratis", e il solito WordPress che tutti gli interni sapevano già usare. Praticamente zero onboarding: lo usava chiunque dovesse usarlo, senza aprire un ticket.
 
-Prima settimana dal lancio: 9.000 signup. **app del mese su App Store Italia**. 400k raccolti dagli investitori.
+Prima settimana dal lancio: 9.000 signup. **app del mese su App Store Italia**. Quasi 500k raccolti dagli investitori.
 
 ---
 ---
