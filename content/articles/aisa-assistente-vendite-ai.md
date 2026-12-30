@@ -1,7 +1,7 @@
 ---
 title: "AISA: l'assistente vendite AI per l'e-commerce"
 date: "2025-07-27T18:45:00.000Z"
-updated: "2026-07-08"
+updated: "2026-12-30"
 categories:
   - "ai"
   - "dev"
@@ -18,6 +18,8 @@ sticky: false
 ---
 
 _Nel mio percorso di imprenditore e consulente digitale, ho sempre cercato soluzioni in grado non solo di risolvere problemi, ma di anticiparli. Oggi vi presento il mio ultimo progetto, **AISA (AI Sales Assistant)**, un passo avanti nell'evoluzione dell'interazione tra brand e cliente, nato per superare i limiti dei chatbot tradizionali._
+
+AISA è un prodotto di Traction, l'azienda che ho co-fondato. Ne ho curato progettazione e sviluppo.
 
 Se gestisci un e-commerce o un qualsiasi business con una presenza online, sai bene quanto sia cruciale l'assistenza clienti. Spesso, però, i chatbot tradizionali sono una fonte di frustrazione, incapaci di comprendere le reali esigenze dell'utente. **La tecnologia dovrebbe essere un acceleratore, non un ostacolo.**
 
