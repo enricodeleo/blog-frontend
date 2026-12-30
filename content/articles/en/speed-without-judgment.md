@@ -2,6 +2,7 @@
 title: "Speed without judgment"
 description: "Vibe coding didn't invent badly written software. It just removed the friction. And speed, without the time to evaluate, only produces faster mistakes."
 date: "2026-07-12T12:00:00.000Z"
+updated: "2026-12-30"
 categories:
   - "dev"
   - "ai"
@@ -144,3 +145,7 @@ The difference between an engineer who uses AI well and one who uses it badly is
 Those are uncomfortable questions to ask when you've just had a productive afternoon and the screen is full of new code and the tests are passing.
 
 _Ask them anyway._
+
+---
+
+**Cited in** (Italian original): Longo M.C., Faraci R. (2026), "Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms", *Sinergie Italian Journal of Management*, 44(3), 329-357. [doi.org/10.7433/s131.2026.12](https://doi.org/10.7433/s131.2026.12)

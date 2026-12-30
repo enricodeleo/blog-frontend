@@ -74,3 +74,7 @@ Ed è proprio questo il problema. Con lo stack nuovo stai debuggando nel buio al
 Il CMS in C sarebbe stato figo da raccontare ai meetup.
 
 **I 9.000 signup erano meglio.**
+
+---
+
+**Citato in:** Longo M.C., Faraci R. (2026), "Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms", *Sinergie Italian Journal of Management*, 44(3), 329-357. [doi.org/10.7433/s131.2026.12](https://doi.org/10.7433/s131.2026.12)

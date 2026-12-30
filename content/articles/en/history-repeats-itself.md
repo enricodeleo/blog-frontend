@@ -2,6 +2,7 @@
 title: "History repeats itself"
 description: "In 2015, graph databases were the future. Today I use Postgres for almost everything. In between: MongoDB, mixed ObjectIds, and the usual bill that arrives later. It's happening again with vector databases."
 date: "2026-07-12T10:00:00.000Z"
+updated: "2026-12-30"
 categories:
   - "dev"
 tags:
@@ -86,3 +87,7 @@ The cost of exotic infrastructure is always paid later, never up front. And "lat
 I carry one rule with me across projects: **minimum diff, less moving parts**. Every additional component is a dependency, something that can break, something with side effects that are sometimes implicit. Something someone has to understand, maintain, upgrade. **The cost is never only technical — it's cognitive, operational, economic.**
 
 Choosing the most straightforward technology that solves the problem isn't a shortcut. It's the job.
+
+---
+
+**Cited in** (Italian original): Longo M.C., Faraci R. (2026), "Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms", *Sinergie Italian Journal of Management*, 44(3), 329-357. [doi.org/10.7433/s131.2026.12](https://doi.org/10.7433/s131.2026.12)

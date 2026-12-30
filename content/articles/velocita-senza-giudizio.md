@@ -2,6 +2,7 @@
 title: "Velocità senza giudizio"
 description: "Il vibe coding non ha inventato il codice scritto male. Ha solo tolto l'attrito. E la velocità, senza il tempo di valutare, produce solo errori più rapidi."
 date: "2026-04-03T10:00:00.000Z"
+updated: "2026-12-30"
 categories:
   - "dev"
   - "ai"
@@ -143,3 +144,7 @@ La differenza tra un ingegnere che usa l'AI bene e uno che la usa male non è te
 Sono domande scomode da fare quando hai appena passato un pomeriggio produttivo e lo schermo è pieno di codice nuovo e i test passano.
 
 _Falle lo stesso._
+
+---
+
+**Citato in:** Longo M.C., Faraci R. (2026), "Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms", *Sinergie Italian Journal of Management*, 44(3), 329-357. [doi.org/10.7433/s131.2026.12](https://doi.org/10.7433/s131.2026.12)
