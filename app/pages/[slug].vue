@@ -63,6 +63,8 @@
         <ContentRenderer :value="post" />
       </article>
 
+      <ArticleAuthor locale="it" />
+
       <!-- Tags -->
       <div class="mt-12 pt-8 border-t border-[#c0ccda] dark:border-gray-700">
         <p class="text-lg mb-3 text-[#3c4858] dark:text-[#F8FAFC]">
@@ -143,16 +145,12 @@ const dateLong = computed(() => {
 const { data: related } = await useAsyncData(
   `related-${slug}`,
   async () => {
-    const category = post.value?.categories?.[0]
-    if (!category || !post.value?.path) return []
-    const categoryFilter = `%"${category}"%`
-    return queryCollection('articles')
-      .where('categories', 'LIKE', categoryFilter)
+    if (!post.value?.path) return []
+    const candidates = await queryCollection('articles')
       .where('lang', '=', post.value.lang || 'it')
-      .where('path', '!=', post.value.path)
-      .order('date', 'DESC')
-      .limit(2)
+      .select('path', 'title', 'description', 'date', 'categories', 'tags', 'coverImage')
       .all()
+    return pickRelatedPosts(post.value, candidates)
   }
 )
 

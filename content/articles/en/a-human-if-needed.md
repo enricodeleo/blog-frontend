@@ -2,6 +2,7 @@
 title: "A human, if needed"
 description: "This month's model is a commodity. The real question is what AI does to organizations: an agent for every role, a human if needed."
 date: "2026-07-12T11:00:00.000Z"
+updated: "2026-12-31"
 categories:
   - "ai"
 tags:
@@ -38,7 +39,7 @@ The AI-native company of tomorrow will do the exact opposite: **an agent for eve
 
 This isn't a provocation. It's the logical consequence of where we already are. If an agent covers the first pass at the code, the first draft of the report, the first response to the customer, the role is no longer a person with a tool: it's an automated process with an escalation point. The org chart inverts. The human stops being the workforce and becomes the layer of judgment — the one you escalate to when judgment actually changes the risk.
 
-That changes very concrete questions. "Where do we need hands" becomes "where do we need judgment." And judgment isn't hired, it's accumulated. The people who move up are the ones who have already seen the failure modes, who can tell a plausible output from a correct one, who know when to stop the machine. Thresholds, review, escalation stop being decorative compliance and become the actual design of the organization.
+That changes very concrete questions. "Where do we need hands" becomes "where do we need judgment." And judgment isn't hired, it's accumulated. The people who move up are the ones who have already seen the failure modes, who can tell [a plausible output from a correct one](/en/speed-without-judgment), who know when to stop the machine. Thresholds, review, escalation stop being decorative compliance and become the actual design of the organization.
 
 ## The flip side
 

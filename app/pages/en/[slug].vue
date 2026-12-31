@@ -50,6 +50,8 @@
         <ContentRenderer :value="post" />
       </article>
 
+      <ArticleAuthor locale="en" />
+
       <!-- Italian original -->
       <div v-if="post.translation" class="mt-12 pt-8 border-t border-[#c0ccda] dark:border-gray-700">
         <p class="text-lg text-[#3c4858] dark:text-[#F8FAFC]">
@@ -115,12 +117,13 @@ const dateLong = computed(() => {
 // Fetch related English posts
 const { data: related } = await useAsyncData(
   `related-en-${slug}`,
-  () => queryCollection('articles')
-    .where('lang', '=', 'en')
-    .where('path', '!=', path)
-    .order('date', 'DESC')
-    .limit(2)
-    .all()
+  async () => {
+    const candidates = await queryCollection('articles')
+      .where('lang', '=', 'en')
+      .select('path', 'title', 'description', 'date', 'categories', 'tags', 'coverImage')
+      .all()
+    return pickRelatedPosts(post.value, candidates)
+  }
 )
 
 // Runtime config for SEO

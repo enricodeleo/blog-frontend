@@ -2,7 +2,7 @@
 title: "Speed without judgment"
 description: "Vibe coding didn't invent badly written software. It just removed the friction. And speed, without the time to evaluate, only produces faster mistakes."
 date: "2026-07-12T12:00:00.000Z"
-updated: "2026-12-30"
+updated: "2026-12-31"
 categories:
   - "dev"
   - "ai"
@@ -124,7 +124,7 @@ It doesn't show up immediately. It accumulates in decisions the AI made by defau
 
 Ward Cunningham, who coined the term "technical debt," meant something specific: _deliberate_ debt, consciously taken on to move faster now with the intention of paying it back later. Not _accidental_ debt — the kind you accumulate without knowing it because you didn't understand the problem well enough.
 
-**Deliberate debt is a legitimate tool. Accidental debt is capitalized ignorance.**
+**[Deliberate debt is a legitimate tool](/en/a-port-is-not-a-translation). Accidental debt is capitalized ignorance.**
 
 Vibe coding without judgment produces almost exclusively accidental debt. Because speed prevents understanding, and without understanding you can't even consciously choose to go into debt — you just go into debt, without knowing it, without being able to quantify it, without a plan to pay it back.
 

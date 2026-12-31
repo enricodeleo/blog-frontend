@@ -2,7 +2,7 @@
 title: "Il CMS in C che non ho mai scritto"
 description: "Nel 2015 avrei potuto scrivere un CMS in C. Ho scelto WordPress. Sei mesi dopo avevo 9.000 signup, app del mese su App Store Italia e quasi 500k raccolti dagli investitori. Team di sviluppo: io."
 date: "2026-03-28T10:00:00.000Z"
-updated: "2026-12-30"
+updated: "2026-12-31"
 categories:
   - "dev"
   - "startup"
@@ -44,7 +44,7 @@ Un CMS in C avrei ancora finito di scriverlo adesso.
 In sei mesi, team di sviluppo, UI, UX, DevOps composto da... **soltanto me**:
 
 - Backend della piattaforma
-- API REST per l'app mobile
+- [API REST per l'app mobile](/otto-anni-dopo-dallarchitettura-wordpress-al-boom-dei-siti-headless)
 - App iOS 
 - Sistema di cifratura a chiave asincrona per la protezione dei file, **registrato SIAE**
 - Infrastruttura su due macchine sincronizzate con load balancer, gestita con Ansible
@@ -61,7 +61,7 @@ Prima settimana dal lancio: 9.000 signup. **app del mese su App Store Italia**. 
 
 C'è una differenza tra **non conoscere le alternative** e **conoscerle tutte e scegliere quella che funziona** nel contesto e coi vincoli reali.
 
-Il rischio non è "devo imparare la sintassi" o "l'eleganza della soluzione". È che **non conosci ancora i failure mode**.
+Il rischio non è "devo imparare la sintassi" o "l'eleganza della soluzione". È che **[non conosci ancora i failure mode](/la-storia-si-ripete)**.
 
 È come scegliere tra andare in gara con una 500 che guidi da 10 anni — sai che la terza gratta un po', quanti newton applicare allo sterzo, come frena sul bagnato — oppure con un veicolo di ultima generazione che si pilota usando il **pronzione**.
 

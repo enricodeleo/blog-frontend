@@ -2,6 +2,7 @@
 title: "A port is not a translation"
 description: "Porting BullMQ to Rust taught me that the real interface of a system is never its API. It's whatever crosses the boundary — and someone is always watching it."
 date: "2026-07-12T09:00:00.000Z"
+updated: "2026-12-31"
 categories:
   - "dev"
   - "open-source"
@@ -113,7 +114,7 @@ Because a port that tries to do everything in one shot ends one of two ways: it 
 
 Hidden compromises are the ones you don't see in the description but that live in the code. Conventions invented where the spec was unclear. Edge cases left behind out of fatigue. Behaviors that silently diverge from the original system and surface months later, when a user reports that _"it works with Node, not with Rust."_
 
-That's Cunningham's _accidental_ debt — the kind you accumulate without knowing, because you didn't understand the problem well enough. You can't quantify it. You can't pay it down. You don't even know where it is.
+That's [Cunningham's _accidental_ debt](/en/speed-without-judgment) — the kind you accumulate without knowing, because you didn't understand the problem well enough. You can't quantify it. You can't pay it down. You don't even know where it is.
 
 The way to avoid it, in a port, is to invert the instinct: **declare first what you are not doing**.
 
