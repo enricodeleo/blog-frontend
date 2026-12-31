@@ -1,5 +1,5 @@
 ---
-title: "Nobody broke anything"
+title: "Reasonable exceptions"
 description: "An agent wrote code that was correct, tested and well explained. I closed the pull request anyway, because it wasn't right for that system."
 date: "2027-01-14T12:00:00.000Z"
 categories:
@@ -11,13 +11,13 @@ tags:
   - "tech-debt"
   - "build-in-public"
 lang: "en"
-translation: "/nessuno-ha-rotto-niente"
+translation: "/eccezioni-ragionevoli"
 sticky: false
 ---
 
 _An agent wrote code that was correct, tested and well explained. I closed the pull request anyway._
 
-_(This is an English adaptation of my Italian essay [Nessuno ha rotto niente](/nessuno-ha-rotto-niente).)_
+_(This is an English adaptation of my Italian essay [Eccezioni ragionevoli](/eccezioni-ragionevoli).)_
 
 One night in October I closed a pull request that worked.
 

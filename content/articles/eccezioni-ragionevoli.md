@@ -1,5 +1,5 @@
 ---
-title: "Nessuno ha rotto niente"
+title: "Eccezioni ragionevoli"
 description: "Un agente ha scritto codice corretto, testato e ben spiegato. Ho chiuso la pull request lo stesso, perché non era giusta per quel sistema."
 date: "2027-01-14T10:00:00.000Z"
 categories:
@@ -10,13 +10,13 @@ tags:
   - "engineering"
   - "tech-debt"
   - "build-in-public"
-translation: "/en/nobody-broke-anything"
+translation: "/en/reasonable-exceptions"
 sticky: false
 ---
 
 _Un agente ha scritto codice corretto, testato e ben spiegato. Ho chiuso la pull request lo stesso._
 
-_(Anche disponibile in inglese: [Nobody broke anything](/en/nobody-broke-anything).)_
+_(Anche disponibile in inglese: [Reasonable exceptions](/en/reasonable-exceptions).)_
 
 Una notte di ottobre ho chiuso una pull request che funzionava.
 
