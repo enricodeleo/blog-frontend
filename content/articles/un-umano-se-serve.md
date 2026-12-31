@@ -2,6 +2,7 @@
 title: "Un umano, se serve"
 description: "Il modello del mese è una commodity. La domanda vera è cosa fa l'AI alle organizzazioni: un agente per ogni ruolo, un umano se serve."
 date: "2026-07-08T09:00:00.000Z"
+updated: "2026-12-31"
 categories:
   - "ai"
 tags:
@@ -37,7 +38,7 @@ L'azienda AI-native di domani farà l'esatto contrario: **un agente per ogni ruo
 
 Non è una provocazione. È la conseguenza logica di dove siamo già. Se un agente copre il primo giro di codice, il primo report, la prima risposta al cliente, il ruolo non è più una persona con uno strumento: è un processo automatizzato con un punto di escalation. L'organigramma si inverte. L'umano smette di essere la forza lavoro e diventa il livello di giudizio — quello a cui si sale quando il giudizio cambia davvero il rischio.
 
-Questo cambia domande molto concrete. "Dove ci servono mani" diventa "dove serve giudizio". E il giudizio non si assume: si sedimenta. Sale di livello chi i failure modes li ha già visti, chi sa distinguere un output plausibile da uno corretto, chi sa quando fermare la macchina. Soglie, review, escalation smettono di essere compliance decorativa e diventano il design stesso dell'organizzazione.
+Questo cambia domande molto concrete. "Dove ci servono mani" diventa "dove serve giudizio". E il giudizio non si assume: si sedimenta. Sale di livello chi i failure modes li ha già visti, chi sa distinguere [un output plausibile da uno corretto](/velocita-senza-giudizio), chi sa quando fermare la macchina. Soglie, review, escalation smettono di essere compliance decorativa e diventano il design stesso dell'organizzazione.
 
 ## Il rovescio
 

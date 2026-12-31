@@ -2,6 +2,7 @@
 title: "L'interfaccia che non si vede"
 description: "Un porting non è una traduzione. È un esercizio di scoperta su cosa, in un sistema, è davvero il contratto. Quasi sempre non è quello che pensi."
 date: "2026-06-07T10:00:00.000Z"
+updated: "2026-12-31"
 categories:
   - "dev"
   - "open-source"
@@ -113,7 +114,7 @@ Perché un porting che prova a fare tutto in un colpo solo finisce in due modi: 
 
 I compromessi nascosti sono quelli che non vedi nella description ma sono nel codice. Convenzioni inventate dove la spec non era chiara. Edge case lasciati indietro perché stancavano. Comportamenti che divergono in silenzio da quelli del sistema originale e che si scoprono mesi dopo, quando un utente segnala che _"con Node funziona, con Rust no"_.
 
-È il debito _accidentale_ di Cunningham — quello che accumuli senza saperlo, perché non hai capito abbastanza bene il problema. Non puoi quantificarlo. Non puoi ripagarlo. Non sai nemmeno dove sia.
+È il [debito _accidentale_ di Cunningham](/velocita-senza-giudizio) — quello che accumuli senza saperlo, perché non hai capito abbastanza bene il problema. Non puoi quantificarlo. Non puoi ripagarlo. Non sai nemmeno dove sia.
 
 Il modo per evitarlo, in un porting, è invertire l'istinto: **dichiarare per primo quello che non stai facendo**.
 

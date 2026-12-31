@@ -1,7 +1,7 @@
 ---
 title: "Da WordPress a headless: 8 anni di evoluzione web"
 date: "2024-12-11T12:00:00.000Z"
-updated: "2026-07-08"
+updated: "2026-12-31"
 categories:
   - "dev"
 tags:
@@ -18,7 +18,7 @@ sticky: true
 
 Nel 2016, al Meetup WordPress di Roma, parlavo di [**“Modern Gentlemen’s WordPress”**](https://blog.enricodeleo.com/modern-gentlemens-wordpress-un-nuovo-approccio-al-web), un approccio metodico e strutturato per creare applicazioni WordPress mantenibili e performanti. Guardando indietro, quel talk fu una riflessione sullo stato dell’arte e una guida per affrontare il caos di plugin, temi pesanti e customizzazione spesso inefficiente.
 
-Oggi, a distanza di otto anni, il panorama dello sviluppo web è radicalmente cambiato. Le parole chiave del 2024 sono **headless CMS** e **frontend moderni**, con framework come Nuxt3 che dominano la scena. In questa retrospettiva, voglio analizzare cosa è cambiato e come WordPress continui a essere rilevante, ma in modi completamente nuovi.
+Oggi, a distanza di otto anni, il panorama dello sviluppo web è radicalmente cambiato. Le parole chiave del 2024 sono **headless CMS** e **frontend moderni**, con framework come Nuxt3 che dominano la scena. In questa retrospettiva, voglio analizzare cosa è cambiato e come [WordPress continui a essere rilevante](/il-cms-in-c-che-non-ho-mai-scritto), ma in modi completamente nuovi.
 
 ## Il passaggio all'headless CMS
 

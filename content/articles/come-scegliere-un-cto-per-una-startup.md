@@ -1,6 +1,7 @@
 ---
 title: "Come scegliere un CTO per una startup"
 date: "2024-12-10T13:09:09.000Z"
+updated: "2026-12-31"
 categories:
   - "startup"
 tags:
@@ -72,4 +73,4 @@ Trovare il CTO giusto per la tua startup non è solo una questione tecnica: è u
 
 ### Dubbi o esperienze?
 
-Parliamone nei commenti o contattami [sulla mia pagina LinkedIn](https://www.linkedin.com/in/enricodeleo). Sono basato a Roma e collaboro con startup in tutto il mondo per costruire prodotti tecnologici vincenti.
+Parliamone nei commenti o [scrivimi dal mio sito](https://enricodeleo.com/#contatti): lavoro anche come Fractional CTO. Sono basato a Roma e collaboro con startup in tutto il mondo per costruire prodotti tecnologici vincenti.

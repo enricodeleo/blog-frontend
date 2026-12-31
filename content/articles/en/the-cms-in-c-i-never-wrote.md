@@ -2,7 +2,7 @@
 title: "The CMS in C I never wrote"
 description: "In 2015 I could have written a CMS in C. I chose WordPress instead. Six months later I had 9,000 signups, App of the Month on Italy's App Store, and almost €500K raised. Dev team: me."
 date: "2026-07-12T09:00:00.000Z"
-updated: "2026-12-30"
+updated: "2026-12-31"
 categories:
   - "dev"
   - "startup"
@@ -60,7 +60,7 @@ First week after launch: 9,000 signups. **App of the Month on Italy's App Store.
 
 There's a difference between **not knowing the alternatives** and **knowing all of them and choosing the one that works** given the real context and the real constraints.
 
-The risk isn't "I have to learn the syntax" or "the elegance of the solution." It's that **you don't know the failure modes yet**.
+The risk isn't "I have to learn the syntax" or "the elegance of the solution." It's that **[you don't know the failure modes yet](/en/history-repeats-itself)**.
 
 It's like choosing between racing with a car you've driven for ten years — you know the third gear grinds a little, how much force to put into the wheel, how it brakes on wet pavement — or with a brand-new vehicle you steer through something the manual calls trim vectoring.
 

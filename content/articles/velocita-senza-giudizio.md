@@ -2,7 +2,7 @@
 title: "Velocità senza giudizio"
 description: "Il vibe coding non ha inventato il codice scritto male. Ha solo tolto l'attrito. E la velocità, senza il tempo di valutare, produce solo errori più rapidi."
 date: "2026-04-03T10:00:00.000Z"
-updated: "2026-12-30"
+updated: "2026-12-31"
 categories:
   - "dev"
   - "ai"
@@ -123,7 +123,7 @@ Non si manifesta subito. Si accumula in decisioni prese per default dall'AI che 
 
 Ward Cunningham, che il termine "debito tecnico" lo ha inventato, intendeva qualcosa di specifico: il debito _deliberato_, contratto consapevolmente per andare più veloci ora con l'intenzione di ripagarlo dopo. Non il debito _accidentale_, quello che accumuli senza saperlo perché non hai capito abbastanza bene il problema.
 
-**Il debito deliberato è uno strumento legittimo. Il debito accidentale è ignoranza capitalizzata.**
+**[Il debito deliberato è uno strumento legittimo](/bullmq-rs-porting). Il debito accidentale è ignoranza capitalizzata.**
 
 Il vibe coding senza giudizio produce quasi esclusivamente debito accidentale. Perché la velocità impedisce la comprensione, e senza comprensione non puoi nemmeno scegliere consapevolmente di indebitarti — ti indebiti e basta, senza saperlo, senza poterlo quantificare, senza un piano per ripagarlo.
 
